@@ -49,6 +49,8 @@ p { margin: 0 0 16px; color: var(--text); }
 .nav__toggle { background: transparent; border: 1px solid var(--border); border-radius: 10px; width: 42px; height: 38px; display: none; align-items: center; justify-content: center; cursor: pointer; }
 .nav__menu { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; align-items: center; }
 .nav__menu a { text-decoration: none; color: var(--text); font-weight: 500; }
+.theme-toggle { background: transparent; border: 1px solid var(--border); border-radius: 10px; width: 42px; height: 38px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; margin-right: 10px; }
+.theme-toggle i { font-size: 18px; }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--accent); color: var(--accent-contrast); border: 1px solid transparent; padding: 12px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; transition: transform .06s ease, box-shadow .2s ease, background .2s ease; box-shadow: var(--shadow-sm); }
@@ -152,4 +154,35 @@ input:focus, textarea:focus { outline: 2px solid #d1d5db; border-color: #d1d5db;
   :root { --bg: #0b0c10; --bg-muted: #0f1117; --text: #e5e7eb; --text-muted: #9ca3af; --border: #1f2937; --accent: #fafafa; --accent-contrast: #0b0c10; }
   input, textarea { background: #0f1117; }
   .site-header { background: rgba(11,12,16,.7); }
+}
+
+/* Explicit theme classes (override auto scheme) */
+:root.theme-light {
+  --bg: #ffffff;
+  --bg-muted: #f3f4f6;
+  --text: #0f172a;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #111111;
+  --accent-contrast: #ffffff;
+  color-scheme: light;
+}
+
+:root.theme-dark {
+  --bg: #0b0c10;
+  --bg-muted: #0f1117;
+  --text: #e5e7eb;
+  --text-muted: #9ca3af;
+  --border: #1f2937;
+  --accent: #fafafa;
+  --accent-contrast: #0b0c10;
+  color-scheme: dark;
+}
+
+.theme-dark .site-header { background: rgba(11,12,16,.7); }
+.theme-dark input, .theme-dark textarea { background: #0f1117; }
+
+/* Small-screen placement */
+@media (max-width: 720px) {
+  .theme-toggle { margin-right: 8px; }
 }

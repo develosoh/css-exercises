@@ -52,3 +52,44 @@ const yearEl = document.getElementById('year');
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
+
+// Theme toggle with persistence
+(function setupThemeToggle() {
+  const storageKey = 'preferred-theme'; // 'light' | 'dark'
+  const root = document.documentElement; // :root element
+  const btn = document.getElementById('theme-toggle');
+
+  function applyTheme(theme) {
+    root.classList.remove('theme-light', 'theme-dark');
+    if (theme === 'dark') root.classList.add('theme-dark');
+    else if (theme === 'light') root.classList.add('theme-light');
+    if (btn) btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+  }
+
+  function getSystemPref() {
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+
+  const saved = localStorage.getItem(storageKey);
+  const initial = saved === 'light' || saved === 'dark' ? saved : getSystemPref();
+  applyTheme(initial);
+
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const next = root.classList.contains('theme-dark') ? 'light' : 'dark';
+      applyTheme(next);
+      localStorage.setItem(storageKey, next);
+    });
+  }
+
+  // Update on system preference change if no explicit choice
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    mq.addEventListener?.('change', (e) => {
+      const savedPref = localStorage.getItem(storageKey);
+      if (!savedPref) {
+        applyTheme(e.matches ? 'dark' : 'light');
+      }
+    });
+  }
+})();
