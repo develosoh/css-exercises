@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhova — Personal Portfolio</title>
+  <meta name="description" content="A clean, minimal portfolio to showcase design and product work.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Dhova home">dhova<span class="dot">.</span></a>
+      <nav class="nav" aria-label="Primary" id="primary-nav">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle navigation</span>
+          <i class="ri-menu-line"></i>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" aria-pressed="false" title="Toggle theme">
+          <span class="sr-only">Toggle theme</span>
+          <i class="ri-contrast-2-line"></i>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a class="btn btn--sm" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal-on-scroll anim-float">
+          <p class="eyebrow anim-fade anim-delay-1">Design starts here.</p>
+          <h1 class="anim-float anim-delay-2">Hello</h1>
+          <p class="lead anim-fade anim-delay-3">I’m <strong>Dhova</strong>, a product designer crafting delightful and useful digital products.
+          </p>
+          <div class="hero__stats anim-fade anim-delay-2">
+            <div class="stat"><span class="stat__num">+200</span><span class="stat__label">Projects</span></div>
+            <div class="stat"><span class="stat__num">10+</span><span class="stat__label">Years</span></div>
+            <div class="stat"><span class="stat__num">48</span><span class="stat__label">Awards</span></div>
+          </div>
+          <div class="cta">
+            <a class="btn" href="#works">See my work</a>
+            <a class="btn btn--ghost" href="#contact">Hire me</a>
+          </div>
+        </div>
+        <div class="hero__image reveal-on-scroll anim-float anim-delay-1">
+          <img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=1200&auto=format&fit=crop" alt="Portrait" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-3">
+        <article class="card reveal-on-scroll">
+          <h3>About Me</h3>
+          <p>I’m a designer and front‑end engineer focused on clear strategy, crafted
+            aesthetics, and accessible experiences.</p>
+          <ul class="list-icons">
+            <li><i class="ri-checkbox-circle-line"></i> Product Design</li>
+            <li><i class="ri-checkbox-circle-line"></i> UX Research</li>
+            <li><i class="ri-checkbox-circle-line"></i> Branding</li>
+          </ul>
+        </article>
+        <article class="card reveal-on-scroll">
+          <h3>120%</h3>
+          <p>Expect diligence, clear communication, and a partner mindset on every project.</p>
+          <div class="badges">
+            <span class="badge"><i class="ri-star-smile-line"></i> Clients First</span>
+            <span class="badge"><i class="ri-verified-badge-line"></i> Quality Obsessed</span>
+          </div>
+        </article>
+        <article class="card card--media reveal-on-scroll">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Workspace still life">
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section section--muted">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Services</p>
+          <h2>Explore my design journey</h2>
+        </header>
+        <div class="timeline">
+          <div class="timeline__item reveal-on-scroll">
+            <div class="timeline__head">
+              <h3>Creative Strategy</h3>
+              <span>2021 — Present</span>
+            </div>
+            <p>Turning product vision into measurable outcomes with research, narrative, and
+              decision frameworks.</p>
+          </div>
+          <div class="timeline__item reveal-on-scroll">
+            <div class="timeline__head">
+              <h3>Product Design Lead</h3>
+              <span>2018 — 2021</span>
+            </div>
+            <p>Led multi‑disciplinary teams shipping apps used by millions across web and
+              mobile platforms.</p>
+          </div>
+          <div class="timeline__item reveal-on-scroll">
+            <div class="timeline__head">
+              <h3>Brand & Identity</h3>
+              <span>2015 — 2018</span>
+            </div>
+            <p>Built flexible visual languages that scale from pitch decks to product UI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Experience</p>
+          <h2>Selected clients & collabs</h2>
+        </header>
+        <div class="logo-row reveal-on-scroll">
+          <span class="logo-pill">Acme Co</span>
+          <span class="logo-pill">Nova Labs</span>
+          <span class="logo-pill">Sierra</span>
+          <span class="logo-pill">Orbit</span>
+          <span class="logo-pill">More+</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Latest Works</p>
+          <h2>Selected projects</h2>
+        </header>
+        <div class="grid-3 works-grid">
+          <a class="work-card reveal-on-scroll anim-float" href="#" aria-label="Onda Studio project">
+            <img src="https://images.unsplash.com/photo-1587613759331-fd7fbf0b181f?q=80&w=1200&auto=format&fit=crop" alt="Project cover">
+            <div class="work-card__meta">
+              <span>Brand Identity</span>
+              <h3>Onda Studio</h3>
+            </div>
+          </a>
+          <a class="work-card reveal-on-scroll anim-float anim-delay-1" href="#" aria-label="Matter Landing project">
+            <img src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?q=80&w=1200&auto=format&fit=crop" alt="Project cover">
+            <div class="work-card__meta">
+              <span>Web Design</span>
+              <h3>Matter Landing</h3>
+            </div>
+          </a>
+          <a class="work-card reveal-on-scroll anim-float anim-delay-2" href="#" aria-label="Shapes & Shadows project">
+            <img src="https://images.unsplash.com/photo-1558478551-1a378f63328e?q=80&w=1200&auto=format&fit=crop" alt="Project cover">
+            <div class="work-card__meta">
+              <span>3D Art</span>
+              <h3>Shapes & Shadows</h3>
+            </div>
+          </a>
+        </div>
+        <div class="center">
+          <a class="btn btn--ghost" href="#">View all projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner section section--accent">
+      <div class="container">
+        <div class="cta-banner__content">
+          <h3>Exclusive Work Deal: Grab a free consultation</h3>
+          <a href="#contact" class="btn btn--light">Book a call</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section section--muted">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Design Insights & Trends</p>
+          <h2>From the journal</h2>
+        </header>
+        <div class="grid-3">
+          <article class="post-card reveal-on-scroll anim-float">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1200&auto=format&fit=crop" alt="Blog cover">
+            <div class="post-card__body">
+              <a href="#"><h3>Design systems that scale</h3></a>
+              <p>Build an adaptable design language that supports product velocity.</p>
+              <span class="meta">5 min read</span>
+            </div>
+          </article>
+          <article class="post-card reveal-on-scroll anim-float anim-delay-1">
+            <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=1200&auto=format&fit=crop" alt="Blog cover">
+            <div class="post-card__body">
+              <a href="#"><h3>Motion as meaning</h3></a>
+              <p>Thoughtful animation as a communication tool that improves UX.</p>
+              <span class="meta">4 min read</span>
+            </div>
+          </article>
+          <article class="post-card reveal-on-scroll anim-float anim-delay-2">
+            <img src="https://images.unsplash.com/photo-1472289065668-ce650ac443d2?q=80&w=1200&auto=format&fit=crop" alt="Blog cover">
+            <div class="post-card__body">
+              <a href="#"><h3>From idea to MVP</h3></a>
+              <p>Pragmatic strategies for testing assumptions and shipping faster.</p>
+              <span class="meta">7 min read</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section__header center">
+          <p class="eyebrow">Got a vision? Let's bring it to life</p>
+          <h2>Say hello</h2>
+        </header>
+        <form class="contact-form reveal-on-scroll" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> Dhova. All rights reserved.</p>
+      <p><a href="mailto:hello@dhova.com">hello@dhova.com</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
