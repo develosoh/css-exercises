@@ -186,3 +186,33 @@ input:focus, textarea:focus { outline: 2px solid #d1d5db; border-color: #d1d5db;
 @media (max-width: 720px) {
   .theme-toggle { margin-right: 8px; }
 }
+
+/* Custom animations */
+@keyframes floatUp {
+  0% { transform: translateY(14px); opacity: .0; }
+  60% { opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes riseShadow {
+  from { box-shadow: var(--shadow-sm); transform: translateY(0); }
+  to { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+}
+
+.anim-float { animation: floatUp .9s ease-out both; }
+.anim-delay-1 { animation-delay: .08s; }
+.anim-delay-2 { animation-delay: .16s; }
+.anim-delay-3 { animation-delay: .24s; }
+.anim-fade { animation: fadeIn .6s ease-out both; }
+
+.card:hover { animation: riseShadow .25s ease-out both; }
+.work-card:hover { animation: riseShadow .25s ease-out both; }
+.btn:hover { transform: translateY(-1px) scale(1.01); }
+
+/* Motion safety */
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
